@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center_horizontal"
+            android:paddingTop="40dp">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="40dp"/>
+
+
+            <!-- 🔵 TITRE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calculatrice"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 🔢 INPUTS -->
+            <EditText
+                android:id="@+id/op1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nombre 1"
+                android:inputType="numberDecimal"
+                android:textSize="22sp"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText
+                android:id="@+id/op2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nombre 2"
+                android:inputType="numberDecimal"
+                android:textSize="22sp"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- ➕ OPERATIONS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/btnM"
+                    android:text="*"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"/>
+
+                <Button
+                    android:id="@+id/btnP"
+                    android:text="+"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"/>
+
+                <Button
+                    android:id="@+id/btnS"
+                    android:text="-"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"/>
+
+                <Button
+                    android:id="@+id/btnD"
+                    android:text="/"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- 📊 RESULT -->
+            <TextView
+                android:id="@+id/rslt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="26sp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 🚀 NAVIGATION -->
+            <Button
+                android:id="@+id/btnAct2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Go to Activity 2"/>
+
+            <Button
+                android:id="@+id/btnAct3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Go to Activity 3"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnAct4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Go to Activity 4"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnAddContact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Contact"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnGetContact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Get Contact By ID"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnGetAll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Get All Contacts"
+                android:layout_marginTop="6dp"/>
+
+            <!-- 🖼️ IMAGES (رجعناهم للتحت) -->
+            <ImageView
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="20dp"
+                android:src="@mipmap/img1"
+                android:contentDescription="Image 1"/>
+
+            <ImageView
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:src="@mipmap/img1"
+                android:contentDescription="Image 2"/>
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

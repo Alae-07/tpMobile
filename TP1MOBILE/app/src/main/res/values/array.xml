@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="Ecoles">
+        <item>EMSI</item>
+        <item>ISGA</item>
+        <item>EST</item>
+        <item>ISTA</item>
+        <item>ENCG</item>
+        <item>ENSAM</item>
+        <item>ENSA</item>
+        <item>Faculté des Sciences</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
